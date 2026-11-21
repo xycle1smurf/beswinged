@@ -2,8 +2,9 @@ package jsonlogviewer.format.logfmt;
 
 import java.util.LinkedHashMap;
 import java.util.Map;
-import jsonlogviewer.format.AbstractLogFormat;
-import jsonlogviewer.format.Fields;
+
+import org.projectvoodoo.jsonlogviewer.format.AbstractLogFormat;
+import org.projectvoodoo.jsonlogviewer.format.Fields;
 
 /**
  * logfmt (Go {@code log/slog} TextHandler, logrus, Prometheus, Grafana, …):

@@ -3,7 +3,8 @@ package jsonlogviewer.format.pattern;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Map;
-import jsonlogviewer.format.AbstractLogFormat;
+
+import org.projectvoodoo.jsonlogviewer.format.AbstractLogFormat;
 
 /**
  * Konverter auf Basis eines oder mehrerer Layout-Muster ({@link LayoutPattern}). Bei der Erkennung zählt das Muster,

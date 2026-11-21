@@ -12,8 +12,9 @@ import java.util.Map;
 import java.util.Set;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
-import jsonlogviewer.format.AbstractLogFormat;
-import jsonlogviewer.format.Fields;
+
+import org.projectvoodoo.jsonlogviewer.format.AbstractLogFormat;
+import org.projectvoodoo.jsonlogviewer.format.Fields;
 
 /**
  * Übersetzt ein Layout-Muster von Logback ({@code PatternLayout}) oder Log4j/Log4j2 ({@code PatternLayout}),

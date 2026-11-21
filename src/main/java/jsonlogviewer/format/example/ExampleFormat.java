@@ -5,8 +5,9 @@ import java.util.LinkedHashMap;
 import java.util.Map;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
-import jsonlogviewer.format.AbstractLogFormat;
-import jsonlogviewer.format.Fields;
+
+import org.projectvoodoo.jsonlogviewer.format.AbstractLogFormat;
+import org.projectvoodoo.jsonlogviewer.format.Fields;
 
 /**
  * Beispiel und Vorlage für einen eigenen Konverter. Erkennt Zeilen mit senkrechten Strichen als Trenner:

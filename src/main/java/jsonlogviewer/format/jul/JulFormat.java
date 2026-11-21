@@ -8,8 +8,9 @@ import java.util.Locale;
 import java.util.Map;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
-import jsonlogviewer.format.AbstractLogFormat;
-import jsonlogviewer.format.Fields;
+
+import org.projectvoodoo.jsonlogviewer.format.AbstractLogFormat;
+import org.projectvoodoo.jsonlogviewer.format.Fields;
 
 /**
  * java.util.logging mit dem Standard-{@code SimpleFormatter}: zwei Zeilen je Eintrag,

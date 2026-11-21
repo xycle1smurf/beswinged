@@ -6,8 +6,9 @@ import java.util.LinkedHashMap;
 import java.util.Map;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
-import jsonlogviewer.format.AbstractLogFormat;
-import jsonlogviewer.format.Fields;
+
+import org.projectvoodoo.jsonlogviewer.format.AbstractLogFormat;
+import org.projectvoodoo.jsonlogviewer.format.Fields;
 
 /**
  * klog/glog, das Format der Kubernetes-Komponenten (kubelet, Controller, Operatoren):

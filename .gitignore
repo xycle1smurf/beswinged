@@ -25,3 +25,6 @@ replay_pid*
 
 # Build output
 target/
+/.settings/
+/.classpath
+/.project
